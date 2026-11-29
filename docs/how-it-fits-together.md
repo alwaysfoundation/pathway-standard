@@ -6,9 +6,6 @@ is the hand-off from a screen to a person. This note describes how three indepen
 pieces of open infrastructure could join into one path from attention to a local church,
 and which people and skills that path needs.
 
-The longer argument, with sourced figures and a labelled funnel model, is the essay
-[The harvest, the laborers and the hands between](https://danieldizon.ai/writings/the-harvest-and-the-laborers).
-
 ## Three layers, one job each
 
 | Layer | Job | Who runs it | Where |
@@ -83,7 +80,6 @@ preparatory work in each role. The judgement in each role stays with a person.
 ## Status
 
 Dust v0.3, the Pathway implementer spec and validator, and the Always platform exist
-today. The end-to-end path above is a proposed design: no ministry runs it yet, and the
-figures in the essay are a model with labelled assumptions. Dust is a Rejoice project.
+today. The end-to-end path above is a proposed design, and no ministry runs it yet. Dust is a Rejoice project.
 The Pathway implementer spec is independent work and is not published or endorsed by
 Always Foundation. Neither repository speaks for any ministry or platform.
